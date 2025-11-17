@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Погода</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Погода в городе</h1>
+    <input type="text" id="cityInput" placeholder="Введите город" required>
+    <button onclick="getWeather()">Показать</button>
+    <div id="weather"></div>
+
+    <h2>Поиск по координатам</h2>
+    <label>
+      <input type="number" id="latInput" placeholder="Широта" step="0.01" required>
+    </label>
+    <label>
+      <input type="number" id="lonInput" placeholder="Долгота" step="0.01" required>
+    </label>
+    <button onclick="getWeatherByCoords()">Показать по координатам</button>
+
+    <h2>Быстрый поиск по крупным городам</h2>
+    <div id="quickCities" class="quick-cities"></div>
+  </div>
+
+  <!-- Контейнер для анимаций -->
+  <div id="animation-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
